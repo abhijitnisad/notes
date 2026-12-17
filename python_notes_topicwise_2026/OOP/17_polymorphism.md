@@ -476,7 +476,7 @@ Python generally raises an `AttributeError` when the missing attribute or method
           |                    |
     Inheritance-based      Duck Typing
           |                    |
-    Method overriding     Compatible behavior
+    Method overriding     Coampatible behavior
           |                    |
     Parent / Child        Unrelated classes
 ```
